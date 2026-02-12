@@ -72,7 +72,9 @@ echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
 sudo apt update
 sudo apt install jenkins
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+
 sudo chmod 755 /home
 sudo chmod 755 /home/ubuntu
 sudo chown -R jenkins:jenkins /home/ubuntu/apache-tomcat-9.0.115
+
 
